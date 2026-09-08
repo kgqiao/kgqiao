@@ -22,7 +22,7 @@ I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterp
 
 Building ML and 3D perception systems — depth estimation, edge deployment, and LiDAR-based 3D detection — with a focus on making models work under real hardware and latency constraints.
 
-## 🔧 What I'm building this summer:
+## 🔧 What I'm currently building:
 
 - **Depth Anything v2 fine-tune** — monocular depth estimation, fine-tuned and benchmarked on NYU Depth V2
 - **4D Spatiotemporal Scene Graph Update & Volumetric Change Engine** - A 4D perception framework that uses multi-temporal imagery and camera geometry to detect 3D structural changes and automatically update autonomous vehicle HD maps
