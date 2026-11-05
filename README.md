@@ -20,19 +20,24 @@ I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterp
 
 ## 🔭 What I'm currently working on:
 
-Building ML and 3D perception systems — depth estimation, edge deployment, and LiDAR-based 3D detection — with a focus on making models work under real hardware and latency constraints.
+Building 3D perception from a single camera — monocular depth, 3D scenes from depth, camera motion and scale — and measuring where it breaks against lidar and ground truth on real driving data.
 
 ## 🔧 What I'm currently building:
 
-- **Depth Anything v2 fine-tune** — monocular depth estimation, fine-tuned and benchmarked on NYU Depth V2
-- **4D Spatiotemporal Scene Graph Update & Volumetric Change Engine** - A 4D perception framework that uses multi-temporal imagery and camera geometry to detect 3D structural changes and automatically update autonomous vehicle HD maps
-
-*(Links go live as each project finishes — check back soon.)*
+| Project | What it does | Stack |
+|---|---|---|
+| [**Mono-to-3D depth pipeline**](https://github.com/kgqiao/mono-to-3d_perception_depth_pipeline) | One camera image to a metric 3D scene: Depth Anything V2, back-projection, a RANSAC ground plane, and depth scored against lidar on 1,000 KITTI validation images, with error broken down by distance | Python, NumPy, OpenCV, PyTorch, Open3D |
+| [**Monocular visual odometry with scale**](https://github.com/kgqiao/mono-visual-odometry-scale) | Camera motion from one camera on KITTI, and four ways to recover the missing scale (none, ground truth, road plane, depth model). On sequence 04, the road-plane scale cuts drift from 31% to about 11% | Python, OpenCV, NumPy, C++ |
+| [**Depth confidence**](https://github.com/kgqiao/monocular-depth-confidence-estimation) | A per-pixel confidence head for monocular depth, so a system knows when not to trust it in rain or at night. 5-person team; I own the evaluation | Python, PyTorch |
+| **HP3D printer app** (HP, internal) | A desktop app for HP's 3D printers, connected to the printers through the JetFusion API; I built validation algorithms and a cascading state-synchronization pipeline | Python, PySide6 |
+| **Vis ID Asset Hub** (HP, internal) | Designed the metadata schema and access model, improving data discovery for 1,200+ internal users | Data modeling, schema design |
+| [**Transfer learning for fungal images**](https://github.com/kgqiao/Transfer-Learning-for-Fungal-Image-Classification) | Five ImageNet backbones compared on about 9,100 images; best was ResNet101 at 0.738 test F1 and 0.929 AUC | TensorFlow, Keras |
+| [**K-means image segmentation**](https://github.com/kgqiao/kmeans-image-segmentation) | K-means written from scratch in NumPy for color-based segmentation | Python, NumPy |
 
 ## 🌱 Professional Experience:
 
 Currently:
-- **HP Inc** — Acting Systems Software Engineer, 3P3D Engineering
+- **HP Inc** — Software Engineer, HP3D Engineering (Embedded Rotation)
 - **HP Inc** — Data Strategy & Infrastructure Manager (Strategy & Ops)
 
 Previously:
@@ -53,7 +58,3 @@ Previously:
 <!--
 · [Resume](#) 
 -->
-
-
-
-
