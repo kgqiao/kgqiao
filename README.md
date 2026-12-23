@@ -16,9 +16,7 @@ I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterp
 -->
 
 
-# Hi, I'm Katherine!
-
-Software engineer (Python) at HP building REST API integrations, data pipelines and workflow automation, and pursuing an MS in Computer Science at USC.
+Hi, I'm Katherine! I'm a Software Engineer at HP building REST API integrations, data pipelines and workflow automation, and pursuing an MS in Computer Science at USC.
 
 <!--
 ## 🔭 What I'm currently working on:
