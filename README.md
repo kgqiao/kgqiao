@@ -55,3 +55,5 @@ Previously:
 
 -->
 [LinkedIn](https://www.linkedin.com/in/katherine-qiao/) 
+
+[Portfolio](https://www.katherineqiao.com/) 
