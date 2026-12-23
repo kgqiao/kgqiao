@@ -11,13 +11,16 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterprise data systems, managing relational databases, and leading product lifecycles. Proven expertise in evaluating technical feasibility, hardware/software trade-offs, and integrations for complex ecosystems. 
 -->
 
 
 # Hi, I'm Katherine!
 
-I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterprise data systems, managing relational databases, and leading product lifecycles. Proven expertise in evaluating technical feasibility, hardware/software trade-offs, and integrations for complex ecosystems. 
+Software engineer (Python) at HP building REST API integrations, data pipelines and workflow automation, and pursuing an MS in Computer Science at USC.
 
+<!--
 ## 🔭 What I'm currently working on:
 
 Building 3D perception from a single camera — monocular depth, 3D scenes from depth, camera motion and scale — and measuring where it breaks against lidar and ground truth on real driving data.
@@ -49,7 +52,7 @@ Previously:
 
 - **USC Viterbi** — Masters of Science in Computer Science (MSCS), specialization in Machine Learning, Spatial AI (3D Perception)
 - **Michigan Ross** — Bachelors of Business Administration (BBA) - Technology (Machine Learning in R), Statistics
-
+-->
 
 ## 📫 How to reach me:
 
