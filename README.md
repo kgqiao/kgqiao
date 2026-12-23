@@ -52,12 +52,8 @@ Previously:
 
 - **USC Viterbi** — Masters of Science in Computer Science (MSCS), specialization in Machine Learning, Spatial AI (3D Perception)
 - **Michigan Ross** — Bachelors of Business Administration (BBA) - Technology (Machine Learning in R), Statistics
--->
 
 ## 📫 How to reach me:
 
-[LinkedIn](https://www.linkedin.com/in/katherine-qiao/) 
-
-<!--
-· [Resume](#) 
 -->
+[LinkedIn](https://www.linkedin.com/in/katherine-qiao/) 
