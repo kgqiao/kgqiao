@@ -16,7 +16,7 @@ I'm currently a USC MSCS student with 7 YOE at Oracle and HP architecting enterp
 -->
 
 
-Hi, I'm Katherine! I'm a Software Engineer at HP building REST API integrations, data pipelines and workflow automation, and pursuing an MS in Computer Science at USC.
+Hi, I'm Katherine! I'm a Software Engineer at HP building REST API integrations, data pipelines and workflow automation, and pursuing an MS in Computer Science at USC. I also build computer vision projects (monocular depth, visual odometry); a few are pinned below.
 
 <!--
 ## 🔭 What I'm currently working on:
@@ -54,6 +54,4 @@ Previously:
 ## 📫 How to reach me:
 
 -->
-[LinkedIn](https://www.linkedin.com/in/katherine-qiao/) 
-
-[Portfolio](https://www.katherineqiao.com/) 
+[Website](https://www.katherineqiao.com/) · [LinkedIn](https://www.linkedin.com/in/katherine-qiao/)
